@@ -74,4 +74,23 @@ I build scalable web applications, mobile applications and business solutions.
 📱 Mobile Applications  
 
 
+
+## 👀 Profile Visitors
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=8A2BE2"/>
+
+
+## 📫 Connect With Me
+
+LinkedIn  
+Portfolio  
+Email  
+
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer"/>
+
+</div>
+
 ## 📈 Coding Journey
